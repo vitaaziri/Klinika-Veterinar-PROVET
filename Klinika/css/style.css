@@ -1,0 +1,30 @@
+:root {
+  --btn: #5846ff;
+  --field: #e8e1ff;
+  --disp: 'Unbounded', sans-serif;
+  --body: 'Vend Sans', sans-serif;
+}
+*{box-sizing: border-box;
+  margin: 0;
+  padding: 0;}
+html {scroll-behavior: smooth;}
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  font: 1.3rem/1.35 var(--body);
+  background: linear-gradient(90deg, #6d80e6, #ab8de8 50%, #e698e6) fixed;
+}
+main {flex: 1;}
+a {color: inherit;}
+ul {list-style: none;}
+
+.site-header{display:flex;align-items:center;justify-content:space-between;padding:18px 24px}
+.logo{display:flex;align-items:center;gap:6px;width:240px;text-decoration:none;font:3rem/1 'Bebas Neue',sans-serif}
+.logo img{height:3.4rem}
+.nav{flex:1;max-width:60%}
+.nav ul{display:flex;justify-content:space-around;font-size:1.45rem}
+.nav a{text-decoration:none}.nav a:hover{text-decoration:underline}
+.burger{background:none;border:0;margin-right:20px;cursor:pointer}
+.burger img{display:block;width:24px} 
