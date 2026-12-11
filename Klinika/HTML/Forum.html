@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create account - PROVET</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Unbounded:wght@500;600;700&family=Vend+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="Home.html">
+    <img src="images/logo-white.png" alt="logo">
+    <span>PROVET</span>
+  </a>
+  <nav class="nav">
+    <ul>
+      <li><a href="Home.html">Home</a></li>
+      <li><a href="Home.html#services">Services</a></li>
+      <li><a href="Home.html#contacts">Contacts</a></li>
+      <li><a href="Home.html#help">Help</a></li>
+    </ul>
+  </nav>
+  <button class="burger">
+    <img src="../images/menu.png" alt="menu">
+  </button>
+</header>
+
+<main>
+<form class="booking" action="Home.html" method="post">
+  <p>Fill in the form and submit! We will respond within maximum 5 hours.</p>
+  <div class="row">
+    <div class="field"><label for="n">Name</label><input id="n" name="name" required></div>
+    <div class="field"><label for="e">Email</label><input id="e" name="email" type="email" required></div>
+    <div class="field"><label for="c">Nr. of animals</label><input id="c" name="count" type="number" min="1" value="1" required></div>
+    <a class="cancel" href="Qasja.html">Cancel</a>
+  </div>
+  <div class="row">
+    <div class="field"><label for="s">Surname</label><input id="s" name="surname" required></div>
+    <div class="field"><label for="p">Phone</label><input id="p" name="phone" type="tel" required></div>
+    <div class="field"><label for="sp">Animal/s Species</label><input id="sp" name="species" required></div>
+    <span class="slot"></span>
+  </div>
+  <div class="field reason">
+    <label for="r">Reason for care</label>
+    <textarea id="r" name="reason" required></textarea>
+  </div>
+  <div class="booking-bottom">
+    <div class="stack">
+      <div class="field">
+        <label for="t">Treatment type (optional)</label>
+        <select id="t" name="treatment">
+          <option value="">Not sure yet</option>
+          <option>Consultation</option>
+          <option>Surgery</option>
+          <option>Emergency</option>
+        </select>
+      </div>
+      <div class="field"><label for="d">Prefered date of appointment</label><input id="d" name="date" type="date" required></div>
+      <fieldset class="field radios">
+        <legend>Contact me by</legend>
+        <label><input type="radio" name="contact" value="email" checked> Email</label>
+        <label><input type="radio" name="contact" value="phone"> Phone</label>
+      </fieldset>
+    </div>
+    <button class="btn" type="submit">Submit form</button>
+  </div>
+</form>
+</main>
+</body>
+</html>
