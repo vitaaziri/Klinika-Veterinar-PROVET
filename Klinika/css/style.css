@@ -167,6 +167,7 @@ ul {list-style: none;}
   display: block;
 }
 
+/* login + register */
 .auth {
   display: flex;
   justify-content: center;
