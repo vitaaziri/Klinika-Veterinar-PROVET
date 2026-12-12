@@ -166,3 +166,85 @@ ul {list-style: none;}
   text-decoration: none;
   display: block;
 }
+
+.auth {
+  display: flex;
+  justify-content: center;
+  padding: 0 4vw 20px;
+}
+
+.auth-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  width: min(697px, 100%);
+  min-height: min(690px, calc(100vh - 150px));
+  padding: 34px 110px 30px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #6a5fc7, #7f65c4);
+}
+
+.auth-title {
+  font: 600 2.4rem var(--disp);
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.field label, .field legend {
+  font-size: 1.4rem;
+}
+
+.field input, .field select, .field textarea {
+  height: 42px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--field);
+  font: 1.1rem var(--body);
+  color: #222;
+  box-shadow: 0 3px 5px rgba(30, 10, 90, .3);
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.2rem;
+}
+
+.check input {
+  appearance: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 27px;
+  height: 27px;
+  border-radius: 8px;
+  background: var(--field);
+  color: #e0529c;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.check input:checked::after {
+  content: '\2665';
+}
+
+.auth-card .btn {
+  width: 100%;
+  margin-top: 14px;
+  padding: 22px;
+  border-radius: 8px;
+}
+
+.auth-link {
+  font-size: 1.2rem;
+  color: #e6dcff;
+}
