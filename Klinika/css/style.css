@@ -249,5 +249,92 @@ ul {list-style: none;}
   font-size: 1.2rem;
   color: #e6dcff;
 }
-/* forumi/bookingu*/
 
+
+
+/* forumi/bookingu*/
+.booking {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0 3.8vw 30px;
+  padding: 28px 44px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, .7);
+  color: #2b2540;
+}
+
+.row {
+  display: flex;
+  gap: 36px;
+}
+
+.row .field {
+  flex: 1;
+}
+
+.slot, .cancel {
+  flex: 0 0 220px;
+}
+
+.booking .field label {
+  font-size: 1.2rem;
+}
+
+.booking .field input, .booking .field select, .booking .field textarea {
+  height: 34px;
+  border: 1px solid #2b2540;
+  border-radius: 3px;
+  box-shadow: none;
+  font-size: 1rem;
+}
+
+.booking textarea {
+  height: 200px;
+  padding: 10px;
+  resize: none;
+}
+
+.booking .reason {
+  width: calc(100% - 256px);
+}
+
+.booking .radios input {
+  height: auto;
+  border: 0;
+  box-shadow: none;
+  accent-color: var(--btn);
+}
+
+.booking .radios legend {
+  font-size: 1.2rem;
+}
+
+.cancel {
+  align-self: flex-start;
+  padding: 20px 0;
+  border: 2px solid #2b2540;
+  border-radius: 12px;
+  background: #b9a1c9;
+  color: #2b2540;
+  text-align: center;
+  text-decoration: none;
+}
+
+.booking-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 30%;
+}
+
+.booking .btn {
+  padding: 20px 46px;
+  border-radius: 8px;
+}
