@@ -409,4 +409,53 @@ ul {
   border-radius: 8px;
 }
 
-/* Faqja Qasja
+/* Faqja Qasja */
+.choices {
+  display: flex;
+  gap: 6vw;
+  padding: 2vw 7.5vw 0
+}
+
+.choice {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: min(560px, 70vh);
+  padding: 30px;
+  border-radius: 8px;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 4px 8px rgba(40, 20, 120, .3)
+}
+
+.choice--create {
+  background: var(--btn)
+}
+
+.choice--guest {
+  background: rgba(150, 110, 210, .75);
+  border: 3px solid #fff
+}
+
+.choice h1,
+.choice h2 {
+  font: 500 clamp(2rem, 4.2vw, 4rem)/1.2 var(--disp);
+  letter-spacing: -1px
+}
+
+.choice svg {
+  width: 30%;
+  margin: 32px 0;
+  fill: #f8f8ff
+}
+
+.choice p {
+  margin-top: auto;
+  font-size: 1.35rem;
+  color: #bfb3ff
+}
+
+.choice-alt {
+  padding: 12px 7.5vw
+}
