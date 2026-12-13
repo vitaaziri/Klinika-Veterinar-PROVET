@@ -4,11 +4,18 @@
   --disp: 'Unbounded', sans-serif;
   --body: 'Vend Sans', sans-serif;
 }
-*{box-sizing: border-box;
+
+* {
+  box-sizing: border-box;
   margin: 0;
-  padding: 0;}
-html{scroll-behavior: smooth;}
-body{
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -16,20 +23,71 @@ body{
   font: 1.3rem/1.35 var(--body);
   background: linear-gradient(90deg, #6d80e6, #ab8de8 50%, #e698e6) fixed;
 }
-main{flex: 1;}
-a {color: inherit;}
-ul {list-style: none;}
 
-.site-header{display:flex;align-items:center;justify-content:space-between;padding:18px 24px}
-.logo{display:flex;align-items:center;gap:6px;width:240px;text-decoration:none;font:3rem/1 'Bebas Neue',sans-serif}
-.logo img{height:3.4rem}
-.nav{flex:1;max-width:60%}
-.nav ul{display:flex;justify-content:space-around;font-size:1.45rem}
-.nav a{text-decoration:none}.nav a:hover{text-decoration:underline}
-.burger{background:none;border:0;margin-right:20px;cursor:pointer}
-.burger img{display:block;width:24px} 
+main {
+  flex: 1;
+}
 
-.btn{
+a {
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 24px
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 240px;
+  text-decoration: none;
+  font: 3rem/1 'Bebas Neue', sans-serif
+}
+
+.logo img {
+  height: 3.4rem
+}
+
+.nav {
+  flex: 1;
+  max-width: 60%
+}
+
+.nav ul {
+  display: flex;
+  justify-content: space-around;
+  font-size: 1.45rem
+}
+
+.nav a {
+  text-decoration: none
+}
+
+.nav a:hover {
+  text-decoration: underline
+}
+
+.burger {
+  background: none;
+  border: 0;
+  margin-right: 20px;
+  cursor: pointer
+}
+
+.burger img {
+  display: block;
+  width: 24px
+}
+
+.btn {
   display: inline-block;
   padding: 20px 52px;
   border: 0;
@@ -43,7 +101,7 @@ ul {list-style: none;}
   box-shadow: 0 4px 8px rgba(40, 20, 120, .3);
 }
 
-.btn--ghost{
+.btn--ghost {
   padding: 18px 32px;
   background: rgba(120, 90, 180, .55);
   border: 2px solid #fff;
@@ -57,45 +115,45 @@ ul {list-style: none;}
   overflow: hidden;
 }
 
-.hero-copy{
+.hero-copy {
   flex: 1.2;
   display: flex;
   flex-direction: column;
   gap: 4vh;
 }
 
-.hero-title{
+.hero-title {
   font: 700 clamp(2rem, 4.3vw, 4.4rem) / 1.25 var(--disp);
   -webkit-text-stroke: 1.5px #efe6ff;
   paint-order: stroke fill;
 }
 
-.hero-text{
+.hero-text {
   max-width: 30em;
   margin-left: 3vw;
   font-size: 1.6rem;
   opacity: .85;
 }
 
-.hero-actions{
+.hero-actions {
   display: flex;
   gap: 9vw;
   margin-left: 2vw;
 }
 
-.hero-media{
+.hero-media {
   flex: 1;
   display: flex;
   justify-content: center;
   align-self: flex-end;
 }
 
-.hero-img{
+.hero-img {
   width: min(32vw, 480px);
   transform: translateY(5%);
 }
 
-.about{
+.about {
   padding: 3vw 6vw 2vw;
   font-size: 1.6rem;
   opacity: .92;
@@ -107,7 +165,7 @@ ul {list-style: none;}
   padding: 2vw 6vw 5vw;
 }
 
-.card{
+.card {
   width: 21vw;
   min-width: 220px;
   aspect-ratio: 1;
@@ -135,6 +193,7 @@ ul {list-style: none;}
   font-size: 1.1rem;
   opacity: .75;
 }
+
 .site-footer {
   display: flex;
   justify-content: space-between;
@@ -147,22 +206,27 @@ ul {list-style: none;}
   font-weight: 300;
 }
 
-.footer-left, .footer-right {
+.footer-left,
+.footer-right {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
 
-.footer-right{align-items: flex-end;}
+.footer-right {
+  align-items: flex-end;
+}
 
-.footer-left address{
+.footer-left address {
   font-style: normal;
   margin-bottom: 24px;
 }
 
-.footer-left li{list-style: none;}
+.footer-left li {
+  list-style: none;
+}
 
-.footer-left a{
+.footer-left a {
   text-decoration: none;
   display: block;
 }
@@ -198,11 +262,14 @@ ul {list-style: none;}
   gap: 4px;
 }
 
-.field label, .field legend {
+.field label,
+.field legend {
   font-size: 1.4rem;
 }
 
-.field input, .field select, .field textarea {
+.field input,
+.field select,
+.field textarea {
   height: 42px;
   padding: 0 12px;
   border: 0;
@@ -273,7 +340,8 @@ ul {list-style: none;}
   flex: 1;
 }
 
-.slot, .cancel {
+.slot,
+.cancel {
   flex: 0 0 220px;
 }
 
@@ -281,7 +349,9 @@ ul {list-style: none;}
   font-size: 1.2rem;
 }
 
-.booking .field input, .booking .field select, .booking .field textarea {
+.booking .field input,
+.booking .field select,
+.booking .field textarea {
   height: 34px;
   border: 1px solid #2b2540;
   border-radius: 3px;
@@ -338,3 +408,5 @@ ul {list-style: none;}
   padding: 20px 46px;
   border-radius: 8px;
 }
+
+/* Faqja Qasja
