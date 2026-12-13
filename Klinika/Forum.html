@@ -45,3 +45,27 @@
     <label for="r">Reason for care</label>
     <textarea id="r" name="reason" required></textarea>
   </div>
+  <div class="booking-bottom">
+    <div class="stack">
+      <div class="field">
+        <label for="t">Treatment type (optional)</label>
+        <select id="t" name="treatment">
+          <option value="">Not sure yet</option>
+          <option>Consultation</option>
+          <option>Surgery</option>
+          <option>Emergency</option>
+        </select>
+      </div>
+      <div class="field"><label for="d">Prefered date of appointment</label><input id="d" name="date" type="date" required></div>
+      <fieldset class="field radios">
+        <legend>Contact me by</legend>
+        <label><input type="radio" name="contact" value="email" checked> Email</label>
+        <label><input type="radio" name="contact" value="phone"> Phone</label>
+      </fieldset>
+    </div>
+    <button class="btn" type="submit">Submit form</button>
+  </div>
+</form>
+</main>
+</body>
+</html>
